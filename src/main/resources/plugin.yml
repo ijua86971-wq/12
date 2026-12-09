@@ -1,0 +1,13 @@
+name: BasePlugin
+version: '${version}'
+main: com.uij100.baseplugin.BasePlugin
+api-version: '26.3'
+author: Uij100
+description: Builds and destroys the Dark Goth Castle for player Uij100
+commands:
+  base:
+    description: Build the Dark Goth Castle at your location
+    usage: /base
+  desbase:
+    description: Destroy the previously built Dark Goth Castle
+    usage: /desbase
